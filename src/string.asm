@@ -1,3 +1,5 @@
+; arguments:
+; rdi: pointer to string
 global strlen
 strlen:
     xor rax, rax

@@ -11,6 +11,8 @@ print:
     call sys_write
     ret
 
+; arguments:
+; rdi: pointer to string
 prints:
     call strlen
     mov rsi, rax

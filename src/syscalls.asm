@@ -1,4 +1,5 @@
 global sys_write
+global sys_exit
 
 ; arguments:
 ; rdx: file descriptor
@@ -14,3 +15,11 @@ sys_write:
     mov rax, 1
     syscall
     ret
+
+; arguments:
+; rdi: exit code
+sys_exit:
+    ; arg1 is expected to be in rdi already
+    ; 60 = exit
+    mov rax, 60
+    syscall
